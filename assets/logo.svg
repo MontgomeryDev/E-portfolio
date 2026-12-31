@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-label="Montgomery Dev frontend development logo">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#101b37"/><stop offset="1" stop-color="#020716"/></radialGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="0.2" y2="1"><stop stop-color="#0ad6f7"/><stop offset="0.55" stop-color="#0698ef"/><stop offset="1" stop-color="#0849dc"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0.3" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#b5bfd5"/></linearGradient>
+ <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1536" height="1024" fill="url(#bg)"/>
+<g opacity="0.18" filter="url(#glow)" fill="#008eff"><path d="M557 251 375 374 375 423 557 546 557 473 446 397 557 317Z"/><path d="M979 251 1161 374 1161 423 979 546 979 473 1090 397 979 317Z"/></g>
+<path fill="url(#blue)" d="M557 251 375 374 375 423 557 546 557 473 446 397 557 317Z"/>
+<path fill="url(#blue)" d="M979 251 1161 374 1161 423 979 546 979 473 1090 397 979 317Z"/>
+<path fill="url(#silver)" d="M590 249 H648 L768 399 L888 249 H946 V533 H890 V310 L768 499 L646 310 V533 H590 Z"/>
+<text x="768" y="678" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="128" letter-spacing="-5"><tspan fill="#f9fbff">Montgomery</tspan><tspan fill="#00a8fa"> Dev</tspan></text>
+<g fill="#cbd4e6"><rect x="135" y="750" width="164" height="3" rx="1.5"/><rect x="1238" y="750" width="164" height="3" rx="1.5"/></g>
+<text x="768" y="767" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="39" letter-spacing="13" fill="#cbd4e6">FRONTEND DEVELOPMENT</text>
+</svg>
